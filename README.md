@@ -12,7 +12,7 @@
 claude plugin marketplace add /đường/dẫn/youtube-thumbnail-plugin
 claude plugin install youtube-thumbnail@thumbskill
 ```
-Nếu đưa lên GitHub: `claude plugin marketplace add <owner>/<repo>`.
+Từ GitHub: `claude plugin marketplace add DaemonZZ/youtube-thumbnail-plugin` rồi `claude plugin install youtube-thumbnail@thumbskill`.
 
 ## Cập nhật
 Sửa file trong `skills/youtube-thumbnail/`, tăng `version` trong `.claude-plugin/plugin.json`, rồi `claude plugin marketplace update thumbskill`.
