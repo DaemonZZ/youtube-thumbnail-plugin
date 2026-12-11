@@ -1,0 +1,14 @@
+{
+  "name": "thumbskill",
+  "owner": {
+    "name": "ThumbSkill"
+  },
+  "plugins": [
+    {
+      "name": "youtube-thumbnail",
+      "source": "./",
+      "description": "Định hướng và kiểm thumbnail YouTube theo quy trình có cổng kiểm."
+    }
+  ],
+  "description": "Bộ hướng dẫn thumbnail YouTube có quy trình cổng kiểm."
+}
