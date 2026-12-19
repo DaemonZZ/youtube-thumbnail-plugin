@@ -19,7 +19,7 @@
 | 5 cách cải thiện tiếng Anh thông dụng cho NGƯỜI MỚI | Tiếng Anh kém | (thiếu) | 5 cách, người mới | Thiếu tò mò |
 
 **Quy tắc kèm theo:**
-- **Dưới ~60 ký tự**; từ khóa chính ở **nửa đầu** (điện thoại cắt tiêu đề sau ~60–70 ký tự).
+- Nhắm **≤ 60 ký tự**, trần cứng 70; từ khóa chính ở **nửa đầu** (điện thoại cắt tiêu đề sau ~60–70 ký tự).
 - Viết hoa hoặc nhấn từ khóa vừa phải; không viết hoa toàn bộ.
 - Từ khóa người ta hay tìm (SEO) nằm tự nhiên trong câu, không nhồi.
 
@@ -48,3 +48,36 @@ Khi tự đề xuất tiêu đề, hãy tư duy đúng theo prompt này (và đ�
 | Ví dụ | 3 bước đi vào giấc ngủ sâu theo phong cách lính Mỹ | NGỦ TRONG 2 PHÚT? |
 
 Nếu hình đã tự kể chuyện, thumbnail có thể không cần chữ.
+
+## 5. Làm tiêu đề và thumbnail thành một cặp (D1, D3)
+
+Người xem thấy ảnh trước, đọc tiêu đề sau, rồi quyết định. Nghĩ cả hai **cùng lúc**, không đặt tiêu đề sau khi vẽ xong.
+
+1. Viết câu D1: "Người xem bấm vì muốn biết …".
+2. Chia việc: ảnh nói **nửa gây sốc**, tiêu đề nói **nửa còn lại** kèm từ khóa. Đọc riêng từng cái vẫn hiểu, đọc chung thì tò mò hơn.
+3. Chữ trên ảnh dùng từ **khác** tiêu đề. Quá nửa số từ trùng nhau là phí chỗ.
+
+| Cặp | Nhận xét |
+|---|---|
+| Ảnh "SÂN BAY LONG THÀNH 16 TỶ $" + tiêu đề "Sân bay Long Thành 16 tỷ USD: cơ hội hay sốt đất?" | ❌ Ảnh đọc lại tiêu đề |
+| Ảnh "1 PHƯỜNG TO HƠN SINGAPORE" + cùng tiêu đề | ✅ Ảnh nêu điều gây choáng, đọc riêng vẫn hiểu; tiêu đề giữ từ khóa |
+
+**Tiêu đề kiểu mục lục** ("Lịch sử X", "X: hành trình từ A đến B", "Từ A đến B: …") nói chủ đề nhưng không nêu lý do bấm. Đổi thành điều nghịch lý nhất trong video.
+
+**Đừng đổi sự rõ ràng lấy tò mò (T4).** Chi tiết lạ để cho ảnh, tiêu đề nói nội dung chính:
+
+| Tiêu đề | Nhận xét |
+|---|---|
+| Thâm Quyến: triệu người từng bỏ đi, sao nay đông 18 triệu? | ❌ Không biết video nói về dân số, di cư hay kinh tế |
+| Thâm Quyến và khoản thưởng từng khiến Bắc Kinh nổi giận | ❌ Chỉ là một chi tiết 2 phút trong video 25 phút |
+| Vì sao Thâm Quyến từ vùng quê nghèo thành thủ phủ công nghệ? | ✅ Đọc một lần biết video giải thích điều gì |
+
+**Chữ trên ảnh cũng phải tự đứng được (C2).** Ngắn không có nghĩa là cụt:
+
+| Chữ trên ảnh | Nhận xét |
+|---|---|
+| DÂN TỪNG BỎ TRỐN | ❌ Dân nào, trốn đi đâu? |
+| BẮT ĐẦU TỪ 4 XU? | ❌ Cái gì bắt đầu? |
+| KINH TẾ TĂNG 14.000 LẦN | ✅ Biết ngay cái gì, chuyện gì, và gây choáng |
+
+**Thuật ngữ ít người biết** (tên hóa chất, tên chiến dịch) không đứng đầu tiêu đề nếu không ai tìm nó; đưa thứ quen thuộc lên trước.

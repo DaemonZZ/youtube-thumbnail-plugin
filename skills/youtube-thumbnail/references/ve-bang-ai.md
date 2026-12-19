@@ -45,6 +45,10 @@ Vẽ lại tối đa khoảng 3 lần. Sau đó, nếu vẫn chưa đạt, dừn
 
 ## 4. Ghép ảnh thật (ảnh chụp người, sản phẩm)
 
+- **Ưu tiên không tách nền**: giữ nguyên ảnh gốc trong nửa khung (đường chia chéo trắng) hoặc ô tròn. Tóc tơ trên nền tối rất khó tách sạch; viền lem, quầng trắng làm ảnh trông rẻ tiền.
+- Với người thật: dùng ảnh chụp có nguồn, không để AI vẽ ảnh giả như thật. Ưu tiên ảnh đúng sự kiện; ảnh chụp lúc khác thì nói rõ với người dùng.
+- Ghi tác giả, link, giấy phép vào tệp nguồn và vào mô tả video khi giấy phép yêu cầu.
+
 - Tách nền **sạch** (mép tóc, vai): mép răng cưa hoặc viền sáng làm thumbnail trông rẻ tiền. Kiểm mép ở cỡ 100% trước khi ghép.
 - Nền phải **cùng hướng sáng** với ảnh chủ thể; thêm bóng đổ nhẹ để chủ thể không "trôi".
 - Ảnh thật của người thật: không chỉnh sai lệch biểu cảm theo hướng bôi nhọ.

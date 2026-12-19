@@ -7,7 +7,7 @@ description: Bộ hướng dẫn định hướng thiết kế thumbnail YouTube
 
 ## 0. Trước khi làm bất cứ gì
 
-1. **Đọc toàn bộ `references/quy-tac.md`.** Đây là danh sách quy tắc có mã (B1…K3) dùng cho mọi bước. Bảng tóm tắt trong file này không thay thế được nó. Khi cần chọn màu, đọc thêm `references/mau-sac-van-ban.md`; chọn font, đọc `references/font-chu.md`; tiêu đề, đọc `references/tieu-de.md`; bố cục khó hoặc cần ví dụ, đọc `references/bo-cuc.md`; nếu phiên vẽ bằng AI hoặc ghép ảnh, đọc `references/ve-bang-ai.md`.
+1. **Đọc toàn bộ `references/quy-tac.md`.** Đây là danh sách quy tắc có mã (D1…K3) dùng cho mọi bước. Bảng tóm tắt trong file này không thay thế được nó. Khi cần chọn màu, đọc thêm `references/mau-sac-van-ban.md`; chọn font, đọc `references/font-chu.md`; tiêu đề, đọc `references/tieu-de.md`; bố cục khó hoặc cần ví dụ, đọc `references/bo-cuc.md`; nếu phiên vẽ bằng AI hoặc ghép ảnh, đọc `references/ve-bang-ai.md`.
 2. **Xác định đang ở bước nào** của quy trình bên dưới. Khi skill được gọi lại giữa chừng (ví dụ "vẽ phương án B", "tải về chèn chữ"), đi tiếp từ bước đó, nhưng vẫn phải qua mọi cổng còn lại.
 
 ## 1. Quy tắc ưu tiên
@@ -31,6 +31,10 @@ Không tự tạo template hay script vẽ chỉ để định hướng. Công c
 ### Bước 1 — Thu thập
 Cần biết: video nói về gì (đọc kịch bản/phụ đề nếu có), chủ đề kênh, người xem, tài nguyên có sẵn (nhân vật, ảnh thật, logo), thương hiệu chính thức (theo định nghĩa ở mục 1), công cụ sẽ vẽ. Chỉ hỏi những gì thật sự thiếu. Điều đoán được thì đoán và ghi là "giả định".
 
+**Xem đối thủ trước khi nghĩ ý tưởng (bắt buộc):** chạy `scripts/so_canh.py --tu-khoa "<từ khóa chính>" --out <thư mục> [--kenh <URL kênh>]` trong thư mục của skill này (cần Python có Pillow, và `yt-dlp`). Mở `so_canh.png` và `doi_thu.md`, ghi 3 dòng: đối thủ nhiều lượt xem đang dùng hình/tiêu đề kiểu gì; điều gì họ lặp lại giống nhau; chỗ trống mình lấy được. Không chạy được thì mở trang tìm kiếm YouTube và xem bằng mắt, nói rõ. Lượt xem cao còn do kênh lớn, đừng kết luận hình nào "có CTR cao" từ lượt xem.
+
+**Xem kết quả cũ của kênh nếu có** (sổ CTR, số liệu người dùng gửi): giữ thứ đã chạy tốt, tránh thứ đã kém. Không có số liệu thì nói là chưa có.
+
 ### Bước 2 — Phiếu thiết kế: đúng 3 phương án
 Luôn đưa **đúng 3 phương án** (A, B, C), **khác nhau về bố cục** hoặc về nội dung chính (B2), không phải ba biến thể màu của cùng một hình. Chỉ đưa ít hơn khi người dùng yêu cầu rõ. Mỗi phương án điền **đủ mọi dòng** của phiếu dưới đây, và mỗi quyết định ghi **mã quy tắc** làm căn cứ. Không được viết "dùng chung màu như phương án trước": mỗi phương án tự nêu nguồn màu (M1/M2), dù kết quả giống nhau.
 
@@ -42,6 +46,9 @@ Phải có ít nhất một lý do cho **bố cục** (bo-cuc.md), một cho **m
 
 ```
 ### Phương án <X> — <tên ngắn>
+**Lý do bấm (D1):** Người xem bấm vì muốn biết <…>
+**Cặp (D3):** ảnh "<chữ trên ảnh>" + tiêu đề "<tiêu đề>" — trùng <n>%
+**Độ kéo bấm:** D1 <0–2> · D2 <…> · D3 <…> · D4 <…> · D5 <…> · D6 <…> = <n>/12; khác đối thủ ở: <…>
 **Vì sao chọn phương án này:**
 1. <áp vào video này> — [<file> §<mục> · <mã>] "<trích ngắn>"
 2. …
@@ -68,7 +75,7 @@ Phải có ít nhất một lý do cho **bố cục** (bo-cuc.md), một cho **m
 ```
 
 ### Cổng 1 — Soát phiếu (trước khi đưa phương án cho người dùng)
-Đối chiếu từng phương án với mọi quy tắc có giai đoạn **P** trong `quy-tac.md`. Mục nào ❌ thì **sửa phiếu trước**, không đưa phiếu sai rồi chờ người dùng phát hiện. Đồng thời soát: có đủ 3 phương án khác bố cục chưa, mỗi phương án có đủ lý do với dẫn chứng `[file §mục · mã]` (ít nhất bố cục, màu, chữ/tiêu đề) chưa, và mục được dẫn có thật trong file không. Kèm cuối mỗi phương án một dòng ngắn: `Cổng 1: đạt <n>/<tổng> — <mã còn ⚠️ và lý do nếu có>`.
+Chấm nhóm **D** trước: dưới 8/12 hoặc D1, D2 = 0 thì đổi ý tưởng, chưa cần soát phần còn lại. Nghĩ ít nhất 6 ý rồi lấy 3 ý điểm cao nhất; ba phương án phải khác nhau ở **lý do bấm**, không chỉ khác bố cục. Sau đó đối chiếu từng phương án với mọi quy tắc có giai đoạn **P** trong `quy-tac.md`. Mục nào ❌ thì **sửa phiếu trước**, không đưa phiếu sai rồi chờ người dùng phát hiện. Đồng thời soát: có đủ 3 phương án khác bố cục chưa, mỗi phương án có đủ lý do với dẫn chứng `[file §mục · mã]` (ít nhất bố cục, màu, chữ/tiêu đề) chưa, và mục được dẫn có thật trong file không. Kèm cuối mỗi phương án một dòng ngắn: `Cổng 1: đạt <n>/<tổng> — <mã còn ⚠️ và lý do nếu có>`.
 
 ### Bước 2b — Người dùng chọn (dừng ở đây, chưa vẽ)
 Sau ba phiếu, đưa một **bảng so sánh ngắn** rồi **hỏi người dùng chọn A, B hay C** (hoặc ghép ý). **Chưa được vẽ, tạo prompt vẽ hay gọi công cụ vẽ** cho tới khi người dùng chọn.
@@ -76,14 +83,17 @@ Sau ba phiếu, đưa một **bảng so sánh ngắn** rồi **hỏi người d�
 ```
 | | A — <tên> | B — <tên> | C — <tên> |
 |---|---|---|---|
+| Lý do bấm (D1) | … | … | … |
+| Độ kéo bấm | n/12 | n/12 | n/12 |
 | Bố cục (B3) | … | … | … |
+| Tiêu đề đi kèm | "…" | "…" | "…" |
 | Chữ trên ảnh | "…" | "…" | "…" |
 | Bộ màu (M1) | … | … | … |
 | Cổng 1 | n/tổng | n/tổng | n/tổng |
 | Mạnh nhất ở | … | … | … |
 | Rủi ro khi vẽ | … | … | … |
 
-**Đề xuất: <X>**, vì <lý do có mã quy tắc>. Bạn chọn phương án nào?
+**Đề xuất: <X>**, vì <lý do bấm mạnh nhất và điểm D, rồi mới tới mã quy tắc khác>. Bạn chọn phương án nào?
 ```
 
 Chỉ bỏ qua bước chờ khi người dùng đã nói rõ trong lần gọi này là "tự chọn rồi vẽ luôn". Khi đó vẫn đưa đủ 3 phiếu và nói đã chọn phương án nào, vì sao. Nếu người dùng chỉ cần định hướng (không vẽ trong phiên), quy trình dừng ở đây.
@@ -98,7 +108,7 @@ Khi công cụ trả ảnh nền, kiểm mọi quy tắc có giai đoạn **N**:
 Theo quy trình của phiên. Nội dung chữ, font, cỡ, màu, xử lý viền phải đúng phiếu.
 
 ### Cổng 3 — Kiểm ảnh hoàn chỉnh (trước khi báo "xong", gửi, tải lên Drive…)
-Trên **file thật**: làm K1 (thu nhỏ ~246 px), K2 (đen trắng), K3 (phủ lưới 3×3 và nhãn thời lượng giả), xem cả ba ảnh, rồi chấm **mọi** quy tắc có giai đoạn **H**. Mục ❌ sửa được thì sửa rồi kiểm lại. Không gọi thumbnail là "đạt" khi còn ❌.
+Trên **file thật**: làm K1 (thu nhỏ ~246 px), K2 (đen trắng), K3 (phủ lưới 3×3 và nhãn thời lượng giả), xem cả ba ảnh, rồi chạy `scripts/so_canh.py --anh <ảnh> --tieu-de "<tiêu đề>" --chu "<chữ trên ảnh>" --tu-khoa … [--kenh …]`, mở `so_canh.png` xem ảnh có chìm giữa đối thủ không, sau đó chấm **mọi** quy tắc có giai đoạn **H** (nhóm D trước). Mục ❌ sửa được thì sửa rồi kiểm lại. Không gọi thumbnail là "đạt" khi còn ❌.
 
 ### Bước 5 — Báo cáo
 Gửi ảnh kèm **bảng chấm** (mẫu ở mục 5). Mọi mục ❌ hoặc ⚠️ còn lại phải nằm trong bảng, có lý do và cách xử lý đề xuất, để người dùng quyết định.
@@ -109,7 +119,8 @@ Khi người dùng hỏi "thumbnail này đúng quy tắc chưa", "chấm giúp"
 1. Đoán **nội dung chính** (B2) và bố cục đang dùng; nói bố cục có khớp không (B3).
 2. Làm K1–K3 nếu xử lý được ảnh.
 3. Chấm **toàn bộ** quy tắc giai đoạn H (và T nếu có tiêu đề) theo mẫu bảng chấm: mỗi mục ✅/⚠️/❌ kèm **dẫn chứng chỉ vào vị trí** trên ảnh.
-4. Đưa **3 sửa đổi đáng làm nhất**, xếp theo tác động, ghi mã quy tắc.
+4. Chấm nhóm D bằng `scripts/so_canh.py`; nếu D1 hoặc D2 hỏng thì sửa đổi số 1 là **đổi ý tưởng**, không phải chỉnh màu hay font.
+5. Đưa **3 sửa đổi đáng làm nhất**, xếp theo tác động, ghi mã quy tắc.
 
 ## 5. Mẫu bảng chấm
 
@@ -129,6 +140,7 @@ Dẫn chứng phải cụ thể (tọa độ, phần trăm, tên màu, từ đ�
 
 ## 6. Lỗi đã gặp khi dùng skill (đừng lặp lại)
 
+- **Ảnh đạt mọi mã bố cục, màu, chữ nhưng không có lý do bấm** (soát 19/12/2026 trên 25 thumbnail của 4 kênh): nhiều ảnh dùng chung công thức nền xanh đen + mèo ngạc nhiên + chữ trắng + khối đỏ; chủ đề chỉ nằm trong chữ; chữ đọc lại tiêu đề. → Nhóm D, chấm trước tiên.
 - **Chỉ kiểm khi người dùng hỏi.** Phương án và ảnh được đưa ra trước, đến khi người dùng hỏi "đúng quy tắc chưa" mới chấm và phát hiện 8/18 mục sai. → Cổng 1–3 là bắt buộc, làm trước khi trình bày.
 - **Lấy "màu kênh" từ quy định thumbnail cũ** (ví dụ một file quy trình ghi màu cho thumbnail video X) rồi gọi đó là màu thương hiệu. → Xem định nghĩa thương hiệu chính thức ở mục 1.
 - **Giữ font và màu cũ của kênh** với lý do "thương hiệu" dù không có bộ nhận diện chính thức. → Như trên.

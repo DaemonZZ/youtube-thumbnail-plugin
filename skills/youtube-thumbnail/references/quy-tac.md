@@ -1,8 +1,26 @@
 # Bộ quy tắc có mã (đọc toàn bộ mỗi lần dùng skill)
 
-Mỗi quy tắc có một **mã** (B1, M3, …). Phiếu thiết kế, các cổng kiểm và bảng chấm đều ghi mã này, để mỗi quyết định truy được về một quy tắc cụ thể. Chi tiết và ví dụ nằm ở các file `bo-cuc.md`, `mau-sac-van-ban.md`, `font-chu.md`, `tieu-de.md`.
+Mỗi quy tắc có một **mã** (D1, B1, M3, …). Phiếu thiết kế, các cổng kiểm và bảng chấm đều ghi mã này, để mỗi quyết định truy được về một quy tắc cụ thể. Chi tiết và ví dụ nằm ở các file `bo-cuc.md`, `mau-sac-van-ban.md`, `font-chu.md`, `tieu-de.md`.
 
 Cột **Giai đoạn** cho biết quy tắc được kiểm ở cổng nào: **P** = phiếu thiết kế (Cổng 1), **N** = ảnh nền chưa chữ (Cổng 2), **H** = ảnh hoàn chỉnh (Cổng 3).
+
+## D — Độ kéo bấm (kiểm TRƯỚC mọi quy tắc khác)
+
+Nhóm B, C, F, M chỉ bảo đảm ảnh **gọn và đọc được**. Ảnh đạt hết các nhóm đó vẫn có thể không ai bấm. Nhóm D trả lời câu hỏi: giữa một hàng video khác, vì sao bấm cái này?
+
+| Mã | Quy tắc | Cách kiểm | Giai đoạn |
+|---|---|---|---|
+| D1 | **Một câu hỏi bỏ ngỏ**: viết được câu "Người xem bấm vì muốn biết …" và câu đó hiện ra từ hình + chữ + tiêu đề, không cần giải thích thêm. Hình và chữ nói **cùng một điều**, hình không được cãi lại chữ | Viết câu đó ra. Che chữ, hỏi hình đang nói gì, rồi so với chữ. Chỉ điền được tên chủ đề ("muốn biết về Thâm Quyến") là ❌ | P, H |
+| D2 | **Nhận ra chủ đề trong 1 giây** bằng thứ người xem đã biết: mặt người nổi tiếng, logo, sản phẩm, địa danh, con số tiền. Nhân vật dẫn của kênh **không tính** vì người lạ chưa biết | Che chữ đi, còn đoán được chủ đề không | P, N, H |
+| D3 | **Tiêu đề và chữ trên ảnh là một cặp**: không quá nửa số từ có nghĩa trên ảnh nằm trong tiêu đề; ảnh nêu cú sốc hoặc cảm xúc, tiêu đề nêu từ khóa và lời hứa | `so_canh.py --chu --tieu-de` | P, H |
+| D4 | **Nổi giữa đối thủ thật**: đặt cạnh các video đầu trang tìm kiếm của từ khóa chính, ở cỡ điện thoại, ảnh của mình vẫn bắt mắt, và có góc chưa ai nói | Xem `so_canh.png`, ghi khác đối thủ ở điểm nào | P, H |
+| D7 | **Cùng loại hình với trang đầu**: đếm bao nhiêu đối thủ dùng ảnh chụp, bao nhiêu dùng tranh vẽ. Đa số là ảnh chụp thì ít nhất một phương án phải là ảnh thật; chọn tranh vẽ thì ghi rõ lý do. Mục này không tính vào điểm n/12 | Ghi "ảnh chụp x/n" vào phiếu | P |
+| D5 | **Không giống video gần nhất của kênh**: khác ít nhất 2 trong 3 thứ (tông nền sáng/tối, cỡ và chỗ đặt chủ thể, loại hình chính) so với 3 video mới nhất | Hàng "video cũ của kênh" trong `so_canh.png` | P, H |
+| D6 | **Có chuyện đang xảy ra**: va chạm, nghịch lý, trước/sau, vật đặt sai chỗ, con số gây choáng. Một nhân vật ngạc nhiên đứng cạnh chữ chưa phải là chuyện | Tả hình bằng một câu có **động từ** | P, N, H |
+
+**Chấm D ở Cổng 1:** mỗi mục 0 / 1 / 2 điểm. Phương án dưới **8/12**, hoặc có **D1 hay D2 = 0**, thì làm lại, không đưa cho người dùng. Điểm này để so các phương án với nhau; nó **không dự đoán CTR**.
+
+**Khi quy tắc chọi nhau:** D đứng trên C và M. Nếu bộ màu chủ đề (M1) làm ảnh chìm giữa đối thủ (D4) hay trùng video cũ (D5), đổi sang nền sáng hoặc đảo vai chủ lực và nhấn, ghi lý do. T3 (nói thật) không bao giờ bị hy sinh cho D.
 
 ## B — Bố cục & ánh nhìn
 
@@ -24,7 +42,7 @@ Cột **Giai đoạn** cho biết quy tắc được kiểm ở cổng nào: **P
 | Mã | Quy tắc | Cách kiểm | Giai đoạn |
 |---|---|---|---|
 | C1 | **3–5 từ, ≤ 2 dòng** (con số tính một từ, ký hiệu → ? ! không tính). Không chữ cũng được nếu hình tự kể chuyện | Đếm | P, H |
-| C2 | Chữ **ngắn, dễ hiểu ngay**, người xem **không phải suy nghĩ** mới hiểu; chỉ cần **liên quan** tới video (không cần tóm ý). **Ưu tiên giọng đùa, hài, hoặc chạm vào tranh luận, bê bối, điều gây tranh cãi** có thật trong video. Không chép nguyên tiêu đề; không khẳng định điều video không nói | Đọc 1 lần: hiểu ngay chưa? có liên quan video không? có thật trong video không? | P, H |
+| C2 | Chữ **ngắn, dễ hiểu ngay**, người xem **không phải suy nghĩ** mới hiểu; phải **liên quan** tới video (không cần tóm ý) và giữ được câu hỏi ở D1: câu đùa mà người lạ không biết video nói gì thì tính là ❌. Đọc **riêng chữ trên ảnh**, chưa xem tiêu đề, phải biết **ai hoặc cái gì, và chuyện gì xảy ra**, và chuyện đó thuộc nội dung chính của video. **Ưu tiên giọng đùa, hài, hoặc chạm vào tranh luận, bê bối, điều gây tranh cãi** có thật trong video. Không chép nguyên tiêu đề; không khẳng định điều video không nói | Đọc 1 lần: hiểu ngay chưa? có liên quan video không? có thật trong video không? | P, H |
 | C3 | Tô màu riêng **đúng một** từ khóa (màu nhấn hoặc khối nền) | Nhìn ảnh | P, H |
 | C4 | Chữ **ngược độ sáng** với nền; nền sáng/rối thì có viền dày hoặc khối nền | Ảnh đen trắng | P, H |
 | C5 | Chữ nằm gọn trong **một hàng hoặc một cột 1/3**; một dòng ≤ ~850 px | Ảnh lưới | P, H |
@@ -55,7 +73,8 @@ Cột **Giai đoạn** cho biết quy tắc được kiểm ở cổng nào: **P
 | Mã | Quy tắc | Cách kiểm | Giai đoạn |
 |---|---|---|---|
 | T1 | **Nỗi đau + Tò mò + Cụ thể**, ghi rõ từng phần là chữ nào | Tách 3 phần | P |
-| T2 | **≤ ~60 ký tự**, từ khóa chính ở nửa đầu | Đếm ký tự | P |
+| T2 | Nhắm **≤ 60 ký tự**, trần cứng 70; từ khóa chính ở nửa đầu; 45 ký tự đầu tự nó đã có lý do bấm | Đếm ký tự | P |
+| T4 | **Rõ nghĩa trước, tò mò sau**: chỉ đọc tiêu đề, người lạ nói đúng được **nội dung chính của cả video** (không phải một chi tiết). Câu trọn vẹn, từ thông dụng, không lược bỏ chủ ngữ, không ghép hai vế bắt người đọc tự nối | Viết "Video này nói về …" chỉ từ tiêu đề, so với tóm tắt video; lệch là ❌ | P |
 | T3 | Video **trả lời được** điều tiêu đề và chữ trên ảnh hứa; sức khỏe/tài chính không khẳng định sai sự thật | Đối chiếu nội dung video | P |
 
 ## K — Phép thử trên file thật
@@ -72,6 +91,8 @@ K1–K3 phải làm trên **ảnh thật** bằng công cụ có trong phiên (t
 
 | Lỗi | Sửa |
 |---|---|
+| Ảnh sạch, đúng bố cục nhưng không có lý do bấm (D1, D6) | Đổi ý tưởng, đừng chỉnh màu: tìm con số, nghịch lý hoặc va chạm mạnh nhất trong kịch bản |
+| Nhân vật kênh chiếm ảnh, không thấy chủ đề (D2) | Vật hoặc người thật của chủ đề làm chủ thể; nhân vật kênh nhỏ lại hoặc tương tác với vật đó |
 | Chữ trắng không viền trên nền sáng | Viền đen dày hoặc khối nền màu sau chữ |
 | Chữ dài như tiêu đề thứ hai | Cắt còn 3–5 từ gây tò mò, phần còn lại để tiêu đề lo |
 | Chủ thể bên trái quay mặt ra mép | Lật ngang ảnh hoặc chuyển chủ thể sang bên kia |

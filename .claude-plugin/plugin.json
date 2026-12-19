@@ -1,6 +1,6 @@
 {
   "name": "youtube-thumbnail",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Định hướng thumbnail YouTube cho mọi kênh: 3 phương án có dẫn chứng, chờ chọn rồi mới vẽ, qua 3 cổng kiểm; chấm thumbnail có sẵn và đặt tiêu đề.",
   "author": { "name": "ThumbSkill" },
   "keywords": ["youtube", "thumbnail", "tiêu đề", "bố cục", "màu sắc", "font"]
