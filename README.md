@@ -4,8 +4,15 @@
 
 ## Gồm
 - Skill `youtube-thumbnail` (tự kích hoạt khi nói "làm thumbnail", "chấm thumbnail", "đặt tiêu đề"…)
-- Lệnh `/youtube-thumbnail:thumbnail [video/chủ đề]`
+- Lệnh `/youtube-thumbnail:thumbnail [video/chủ đề] [anh-that | anh-ve]`
+- Lệnh `/youtube-thumbnail:phong-cach [anh-that | anh-ve | xoa]`: đặt phong cách mặc định cho riêng session
 - Lệnh `/youtube-thumbnail:cham-thumbnail [ảnh] [tiêu đề]`
+
+## Phong cách ảnh
+- `anh-that`: ảnh chụp, ảnh vệ tinh có nguồn và giấy phép, ghép khung, thêm chữ.
+- `anh-ve`: AI tạo ảnh hoặc họa sĩ vẽ.
+
+Không ghi thì lấy mặc định của session, rồi của kênh; chưa có thì hỏi một câu kèm đề xuất theo đối thủ. Thêm phong cách mới trong `references/phong-cach.md`.
 
 ## Cài
 ```

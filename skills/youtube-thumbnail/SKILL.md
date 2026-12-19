@@ -1,13 +1,13 @@
 ---
 name: youtube-thumbnail
-description: Bộ hướng dẫn định hướng thiết kế thumbnail YouTube và tiêu đề video, áp dụng cho mọi kênh, luôn đưa 3 phương án có lý do dẫn từ tài liệu để người dùng chọn trước khi vẽ, rồi qua 3 cổng kiểm bắt buộc. Quyết định bố cục (lưới 1/3, ánh nhìn, vị trí chủ thể), bộ màu theo chủ đề, font, chữ trên ảnh, tiêu đề Nỗi đau + Tò mò + Cụ thể; bàn giao cho người dùng hoặc quy trình vẽ của phiên (AI tạo ảnh, ghép ảnh…), rồi kiểm ảnh nền và ảnh hoàn chỉnh theo bộ quy tắc có mã; cũng dùng để chấm thumbnail có sẵn kèm dẫn chứng. Dùng skill này mỗi khi người dùng nói "làm thumbnail", "ý tưởng thumbnail", "bố cục thumbnail", "chọn màu/font cho thumbnail", "chữ trên thumbnail", "đặt tiêu đề YouTube", "thumbnail này ổn không", "đúng quy tắc chưa", "chấm/nhận xét thumbnail", hoặc gửi ảnh thumbnail để góp ý, kể cả khi không nhắc tới skill. Khi được gọi, skill này được ưu tiên hơn mọi quy tắc thumbnail khác đã có trong phiên. Also for English requests about YouTube thumbnail ideas, layout, colors, fonts, critique, video titles, CTR.
+description: Bộ hướng dẫn định hướng thiết kế thumbnail YouTube và tiêu đề video, áp dụng cho mọi kênh, luôn đưa 3 phương án có lý do dẫn từ tài liệu để người dùng chọn trước khi vẽ, rồi qua 3 cổng kiểm bắt buộc. Chọn phong cách ảnh thật hoặc ảnh vẽ; quyết định bố cục (lưới 1/3, ánh nhìn, vị trí chủ thể), bộ màu theo chủ đề, font, chữ trên ảnh, tiêu đề Nỗi đau + Tò mò + Cụ thể; bàn giao cho người dùng hoặc quy trình vẽ của phiên (AI tạo ảnh, ghép ảnh…), rồi kiểm ảnh nền và ảnh hoàn chỉnh theo bộ quy tắc có mã; cũng dùng để chấm thumbnail có sẵn kèm dẫn chứng. Dùng skill này mỗi khi người dùng nói "làm thumbnail", "ý tưởng thumbnail", "bố cục thumbnail", "chọn màu/font cho thumbnail", "chữ trên thumbnail", "thumbnail ảnh thật", "thumbnail vẽ", "đặt tiêu đề YouTube", "thumbnail này ổn không", "đúng quy tắc chưa", "chấm/nhận xét thumbnail", hoặc gửi ảnh thumbnail để góp ý, kể cả khi không nhắc tới skill. Khi được gọi, skill này được ưu tiên hơn mọi quy tắc thumbnail khác đã có trong phiên. Also for English requests about YouTube thumbnail ideas, layout, colors, fonts, critique, video titles, CTR.
 ---
 
 # YouTube Thumbnail — quy trình có cổng kiểm
 
 ## 0. Trước khi làm bất cứ gì
 
-1. **Đọc toàn bộ `references/quy-tac.md`.** Đây là danh sách quy tắc có mã (D1…K3) dùng cho mọi bước. Bảng tóm tắt trong file này không thay thế được nó. Khi cần chọn màu, đọc thêm `references/mau-sac-van-ban.md`; chọn font, đọc `references/font-chu.md`; tiêu đề, đọc `references/tieu-de.md`; bố cục khó hoặc cần ví dụ, đọc `references/bo-cuc.md`; nếu phiên vẽ bằng AI hoặc ghép ảnh, đọc `references/ve-bang-ai.md`.
+1. **Đọc toàn bộ `references/quy-tac.md`.** Đây là danh sách quy tắc có mã (D1…K3) dùng cho mọi bước. Bảng tóm tắt trong file này không thay thế được nó. Khi cần chọn màu, đọc thêm `references/mau-sac-van-ban.md`; chọn font, đọc `references/font-chu.md`; tiêu đề, đọc `references/tieu-de.md`; bố cục khó hoặc cần ví dụ, đọc `references/bo-cuc.md`; phong cách ảnh thật hay ảnh vẽ, đọc `references/phong-cach.md`; nếu phiên vẽ bằng AI hoặc ghép ảnh, đọc `references/ve-bang-ai.md`.
 2. **Xác định đang ở bước nào** của quy trình bên dưới. Khi skill được gọi lại giữa chừng (ví dụ "vẽ phương án B", "tải về chèn chữ"), đi tiếp từ bước đó, nhưng vẫn phải qua mọi cổng còn lại.
 
 ## 1. Quy tắc ưu tiên
@@ -16,7 +16,7 @@ Khi skill được gọi để làm thumbnail, **bỏ qua tất cả quy tắc t
 
 - **Quy tắc thiết kế cũ = bỏ.** Mọi quy định về bố cục, chỗ đặt chữ, màu thumbnail, font thumbnail, kiểu sticker, "thumbnail video X dùng màu Y"… đều là quy tắc cũ, kể cả khi nó được gọi là "màu của kênh" trong một file quy trình.
 - **Thương hiệu chính thức = giữ.** Chỉ tính là màu/font thương hiệu khi: (a) người dùng nói ngay trong cuộc trò chuyện này, hoặc (b) tài liệu ghi rõ đó là **bộ nhận diện thương hiệu** (logo, brand color, brand font) của cả kênh, không phải quy định riêng cho thumbnail. Không chắc thì **không dùng**: lấy bộ màu và font theo chủ đề, rồi hỏi người dùng một câu ở cuối.
-- **Vẫn dùng từ quy trình cũ** những thứ không phải thiết kế: công cụ vẽ, cách tải và lưu file, kích thước xuất, nhân vật/logo/ảnh có sẵn.
+- **Vẫn dùng từ quy trình cũ** những thứ không phải thiết kế: phong cách mặc định của kênh (`anh-that` / `anh-ve`), công cụ vẽ, cách tải và lưu file, kích thước xuất, nhân vật/logo/ảnh có sẵn.
 - **Yêu cầu trực tiếp của người dùng trong chính lần gọi đó** đứng trên skill. Làm theo họ và ghi rõ mã quy tắc bị vi phạm theo yêu cầu.
 - Khi đã thay một quy tắc cũ, nói ngắn gọn với người dùng là đã thay quy tắc nào.
 
@@ -35,6 +35,9 @@ Cần biết: video nói về gì (đọc kịch bản/phụ đề nếu có), c
 
 **Xem kết quả cũ của kênh nếu có** (sổ CTR, số liệu người dùng gửi): giữ thứ đã chạy tốt, tránh thứ đã kém. Không có số liệu thì nói là chưa có.
 
+### Bước 1b — Chốt phong cách ảnh (S1)
+Hai phong cách: **ảnh thật** (`anh-that`) và **ảnh vẽ** (`anh-ve`). Làm theo `references/phong-cach.md` mục 1: người dùng đã nói, session đã đặt (`scripts/phong_cach.py`) hoặc kênh có mặc định thì dùng luôn, không hỏi; chưa có thì hỏi đúng một câu, kèm đề xuất dựa trên số đối thủ dùng ảnh chụp. Nói "tự chọn rồi vẽ luôn" thì lấy theo đa số đối thủ và báo đã chọn gì. Với `anh-that`, tìm ảnh có giấy phép trước khi viết phiếu.
+
 ### Bước 2 — Phiếu thiết kế: đúng 3 phương án
 Luôn đưa **đúng 3 phương án** (A, B, C), **khác nhau về bố cục** hoặc về nội dung chính (B2), không phải ba biến thể màu của cùng một hình. Chỉ đưa ít hơn khi người dùng yêu cầu rõ. Mỗi phương án điền **đủ mọi dòng** của phiếu dưới đây, và mỗi quyết định ghi **mã quy tắc** làm căn cứ. Không được viết "dùng chung màu như phương án trước": mỗi phương án tự nêu nguồn màu (M1/M2), dù kết quả giống nhau.
 
@@ -46,6 +49,8 @@ Phải có ít nhất một lý do cho **bố cục** (bo-cuc.md), một cho **m
 
 ```
 ### Phương án <X> — <tên ngắn>
+**Phong cách (S1):** <anh-that | anh-ve: kiểu vẽ> — nguồn: <người dùng | mặc định session | mặc định kênh | tự chọn>; đối thủ dùng ảnh chụp <x>/<n> (D7)
+**Nguồn ảnh (chỉ anh-that):** <ảnh> — <tác giả> · <giấy phép> · <link>
 **Lý do bấm (D1):** Người xem bấm vì muốn biết <…>
 **Cặp (D3):** ảnh "<chữ trên ảnh>" + tiêu đề "<tiêu đề>" — trùng <n>%
 **Độ kéo bấm:** D1 <0–2> · D2 <…> · D3 <…> · D4 <…> · D5 <…> · D6 <…> = <n>/12; khác đối thủ ở: <…>
@@ -78,11 +83,12 @@ Phải có ít nhất một lý do cho **bố cục** (bo-cuc.md), một cho **m
 Chấm nhóm **D** trước: dưới 8/12 hoặc D1, D2 = 0 thì đổi ý tưởng, chưa cần soát phần còn lại. Nghĩ ít nhất 6 ý rồi lấy 3 ý điểm cao nhất; ba phương án phải khác nhau ở **lý do bấm**, không chỉ khác bố cục. Sau đó đối chiếu từng phương án với mọi quy tắc có giai đoạn **P** trong `quy-tac.md`. Mục nào ❌ thì **sửa phiếu trước**, không đưa phiếu sai rồi chờ người dùng phát hiện. Đồng thời soát: có đủ 3 phương án khác bố cục chưa, mỗi phương án có đủ lý do với dẫn chứng `[file §mục · mã]` (ít nhất bố cục, màu, chữ/tiêu đề) chưa, và mục được dẫn có thật trong file không. Kèm cuối mỗi phương án một dòng ngắn: `Cổng 1: đạt <n>/<tổng> — <mã còn ⚠️ và lý do nếu có>`.
 
 ### Bước 2b — Người dùng chọn (dừng ở đây, chưa vẽ)
-Sau ba phiếu, đưa một **bảng so sánh ngắn** rồi **hỏi người dùng chọn A, B hay C** (hoặc ghép ý). **Chưa được vẽ, tạo prompt vẽ hay gọi công cụ vẽ** cho tới khi người dùng chọn.
+Sau ba phiếu, đưa một **bảng so sánh ngắn** rồi **hỏi người dùng chọn A, B hay C** (hoặc ghép ý). **Chưa được vẽ, tạo prompt vẽ hay gọi công cụ vẽ** cho tới khi người dùng chọn. Riêng `anh-that`: được (và nên) đưa kèm bản ghép thử từ ảnh đã tìm, vì đó là một phần của phương án.
 
 ```
 | | A — <tên> | B — <tên> | C — <tên> |
 |---|---|---|---|
+| Phong cách (S1) | … | … | … |
 | Lý do bấm (D1) | … | … | … |
 | Độ kéo bấm | n/12 | n/12 | n/12 |
 | Bố cục (B3) | … | … | … |
@@ -99,10 +105,10 @@ Sau ba phiếu, đưa một **bảng so sánh ngắn** rồi **hỏi người d�
 Chỉ bỏ qua bước chờ khi người dùng đã nói rõ trong lần gọi này là "tự chọn rồi vẽ luôn". Khi đó vẫn đưa đủ 3 phiếu và nói đã chọn phương án nào, vì sao. Nếu người dùng chỉ cần định hướng (không vẽ trong phiên), quy trình dừng ở đây.
 
 ### Bước 3 — Bàn giao vẽ
-Chuyển phương án được chọn sang dạng công cụ vẽ dùng được. Với AI tạo ảnh: dùng khung prompt trong `ve-bang-ai.md`, đưa vị trí, độ cao điểm nhấn, vùng trống, màu được phép và màu cấm vào prompt; ảnh nền **không có chữ**. Với ghép ảnh/thiết kế tay: đưa phiếu kèm tọa độ.
+Chuyển phương án được chọn sang dạng công cụ vẽ dùng được. Với AI tạo ảnh: dùng khung prompt trong `ve-bang-ai.md`, đưa vị trí, độ cao điểm nhấn, vùng trống, màu được phép và màu cấm vào prompt; ảnh nền **không có chữ**. Với ghép ảnh/thiết kế tay: đưa phiếu kèm tọa độ. `anh-that` đi đường ghép ảnh, không dùng AI tạo ảnh chụp giả; `anh-ve` đi đường AI tạo ảnh.
 
 ### Cổng 2 — Kiểm ảnh nền (trước khi tải về, ghép chữ, hay hỏi người dùng có dùng ảnh này không)
-Khi công cụ trả ảnh nền, kiểm mọi quy tắc có giai đoạn **N**: B4, B5, B7, B8, B9, B10, M3 (liệt kê **mọi** màu nhìn thấy, kể cả đèn, đồ vật), M4, M5, M6, K3 nếu xử lý được. Lỗi nào sửa được khi ghép (dịch, cắt) thì ghi rõ cách sửa và kiểm lại ở Cổng 3. Lỗi không sửa được khi ghép thì **vẽ lại** (tối đa ~3 lần), rồi mới báo người dùng.
+Khi công cụ trả ảnh nền, kiểm mọi quy tắc có giai đoạn **N**: D2, D6, S2, S3 (danh sách "Kiểm ở Cổng 2" của phong cách trong `phong-cach.md`), B4, B5, B7, B8, B9, B10, M3 (liệt kê **mọi** màu nhìn thấy, kể cả đèn, đồ vật; với `anh-that` chỉ đếm màu chữ, khối và tông chung), M4, M5, M6, K3 nếu xử lý được. Lỗi nào sửa được khi ghép (dịch, cắt) thì ghi rõ cách sửa và kiểm lại ở Cổng 3. Lỗi không sửa được khi ghép thì **vẽ lại**, hoặc với `anh-that` là đổi ảnh, cắt lại (tối đa ~3 lần), rồi mới báo người dùng.
 
 ### Bước 4 — Ghép chữ, hoàn thiện
 Theo quy trình của phiên. Nội dung chữ, font, cỡ, màu, xử lý viền phải đúng phiếu.

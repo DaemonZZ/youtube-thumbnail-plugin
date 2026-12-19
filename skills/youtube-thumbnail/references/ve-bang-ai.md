@@ -2,6 +2,8 @@
 
 Skill không vẽ, nhưng khi phiên dùng AI tạo ảnh (Flow, ChatGPT, Midjourney…) hay ghép ảnh, bản định hướng phải được chuyển sang dạng công cụ đó làm đúng được. Phần này giúp các quy tắc không bị "rơi" ở bước vẽ.
 
+Phong cách `anh-ve` dùng mục 1–3; phong cách `anh-that` dùng mục 4 (xem `phong-cach.md`).
+
 ## 1. Nguyên tắc
 
 - **Ảnh nền không có chữ.** AI tạo ảnh hay sai dấu tiếng Việt. Chữ ghép sau bằng công cụ khác (C1–C5, F1–F4).

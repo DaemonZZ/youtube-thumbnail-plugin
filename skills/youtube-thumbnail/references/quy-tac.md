@@ -1,6 +1,6 @@
 # Bộ quy tắc có mã (đọc toàn bộ mỗi lần dùng skill)
 
-Mỗi quy tắc có một **mã** (D1, B1, M3, …). Phiếu thiết kế, các cổng kiểm và bảng chấm đều ghi mã này, để mỗi quyết định truy được về một quy tắc cụ thể. Chi tiết và ví dụ nằm ở các file `bo-cuc.md`, `mau-sac-van-ban.md`, `font-chu.md`, `tieu-de.md`.
+Mỗi quy tắc có một **mã** (D1, S1, B1, M3, …). Phiếu thiết kế, các cổng kiểm và bảng chấm đều ghi mã này, để mỗi quyết định truy được về một quy tắc cụ thể. Chi tiết và ví dụ nằm ở các file `bo-cuc.md`, `mau-sac-van-ban.md`, `font-chu.md`, `tieu-de.md`.
 
 Cột **Giai đoạn** cho biết quy tắc được kiểm ở cổng nào: **P** = phiếu thiết kế (Cổng 1), **N** = ảnh nền chưa chữ (Cổng 2), **H** = ảnh hoàn chỉnh (Cổng 3).
 
@@ -14,13 +14,23 @@ Nhóm B, C, F, M chỉ bảo đảm ảnh **gọn và đọc được**. Ảnh �
 | D2 | **Nhận ra chủ đề trong 1 giây** bằng thứ người xem đã biết: mặt người nổi tiếng, logo, sản phẩm, địa danh, con số tiền. Nhân vật dẫn của kênh **không tính** vì người lạ chưa biết | Che chữ đi, còn đoán được chủ đề không | P, N, H |
 | D3 | **Tiêu đề và chữ trên ảnh là một cặp**: không quá nửa số từ có nghĩa trên ảnh nằm trong tiêu đề; ảnh nêu cú sốc hoặc cảm xúc, tiêu đề nêu từ khóa và lời hứa | `so_canh.py --chu --tieu-de` | P, H |
 | D4 | **Nổi giữa đối thủ thật**: đặt cạnh các video đầu trang tìm kiếm của từ khóa chính, ở cỡ điện thoại, ảnh của mình vẫn bắt mắt, và có góc chưa ai nói | Xem `so_canh.png`, ghi khác đối thủ ở điểm nào | P, H |
-| D7 | **Cùng loại hình với trang đầu**: đếm bao nhiêu đối thủ dùng ảnh chụp, bao nhiêu dùng tranh vẽ. Đa số là ảnh chụp thì ít nhất một phương án phải là ảnh thật; chọn tranh vẽ thì ghi rõ lý do. Mục này không tính vào điểm n/12 | Ghi "ảnh chụp x/n" vào phiếu | P |
+| D7 | **Cùng loại hình với trang đầu**: đếm bao nhiêu đối thủ dùng ảnh chụp, bao nhiêu dùng tranh vẽ. Con số này dùng để **đề xuất phong cách** (S1). Phong cách đã chọn khác đa số thì ghi rõ và nói cho người dùng, không tự đổi. Mục này không tính vào điểm n/12 | Ghi "ảnh chụp x/n" vào phiếu | P |
 | D5 | **Không giống video gần nhất của kênh**: khác ít nhất 2 trong 3 thứ (tông nền sáng/tối, cỡ và chỗ đặt chủ thể, loại hình chính) so với 3 video mới nhất | Hàng "video cũ của kênh" trong `so_canh.png` | P, H |
 | D6 | **Có chuyện đang xảy ra**: va chạm, nghịch lý, trước/sau, vật đặt sai chỗ, con số gây choáng. Một nhân vật ngạc nhiên đứng cạnh chữ chưa phải là chuyện | Tả hình bằng một câu có **động từ** | P, N, H |
 
 **Chấm D ở Cổng 1:** mỗi mục 0 / 1 / 2 điểm. Phương án dưới **8/12**, hoặc có **D1 hay D2 = 0**, thì làm lại, không đưa cho người dùng. Điểm này để so các phương án với nhau; nó **không dự đoán CTR**.
 
 **Khi quy tắc chọi nhau:** D đứng trên C và M. Nếu bộ màu chủ đề (M1) làm ảnh chìm giữa đối thủ (D4) hay trùng video cũ (D5), đổi sang nền sáng hoặc đảo vai chủ lực và nhấn, ghi lý do. T3 (nói thật) không bao giờ bị hy sinh cho D.
+
+## S — Phong cách ảnh
+
+Chi tiết từng phong cách ở `phong-cach.md`.
+
+| Mã | Quy tắc | Cách kiểm | Giai đoạn |
+|---|---|---|---|
+| S1 | **Phong cách được chốt trước khi nghĩ ý tưởng**: `anh-that` hoặc `anh-ve`, theo lời người dùng → mặc định của session → mặc định của kênh → hỏi một câu | Phiếu ghi phong cách và nguồn | P |
+| S2 | **Một ảnh, một phong cách**: chủ thể và nền cùng loại hình, không dán nhân vật vẽ lên ảnh chụp hay ngược lại, trừ khi người dùng yêu cầu | Nhìn ảnh | P, N, H |
+| S3 | Qua đủ phần **"Không được"** và **"Kiểm ở Cổng 2"** của phong cách đó | Đối chiếu `phong-cach.md` | N, H |
 
 ## B — Bố cục & ánh nhìn
 
@@ -63,7 +73,7 @@ Nhóm B, C, F, M chỉ bảo đảm ảnh **gọn và đọc được**. Ảnh �
 |---|---|---|---|
 | M1 | Phân loại **chủ đề** video và lấy **bộ màu chủ đề** từ `mau-sac-van-ban.md` mục 4 | Ghi tên chủ đề + bộ màu | P |
 | M2 | Nếu có **màu thương hiệu chính thức**, đặt vào vai chủ lực hoặc nhấn, giữ phần còn lại từ bộ chủ đề. Không có thì dùng nguyên bộ chủ đề | Ghi nguồn | P |
-| M3 | **Tối đa 3 màu chính** (chủ lực, chữ, nhấn), **đếm cả màu trong ảnh nền** (đèn, vật trang trí, quần áo). Màu trung tính đen/xám/trắng gần như không tính khi chỉ làm nền phụ | Liệt kê màu nhìn thấy | P, N, H |
+| M3 | **Tối đa 3 màu chính** (chủ lực, chữ, nhấn), **đếm cả màu trong ảnh nền** (đèn, vật trang trí, quần áo); riêng phong cách `anh-that` chỉ đếm màu chữ, khối và tông chung, không đếm màu tự nhiên trong ảnh chụp. Màu trung tính đen/xám/trắng gần như không tính khi chỉ làm nền phụ | Liệt kê màu nhìn thấy | P, N, H |
 | M4 | Màu nhấn chiếm **≈ 10% diện tích** (tối đa ~15%) | Ước lượng % | P, N, H |
 | M5 | Không dùng các **phối sai** của chủ đề đó | Đối chiếu danh sách ❌ | P, N, H |
 | M6 | **Chủ thể tách khỏi nền** (tương phản sáng tối giữa chủ thể và nền) | Ảnh đen trắng | N, H |
