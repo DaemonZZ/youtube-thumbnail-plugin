@@ -1,5 +1,7 @@
 # Tiêu đề
 
+> **Tự do sáng tạo (mọi kênh, từ 26/12/2026):** mọi công thức, giới hạn ký tự và bảng ✅/❌ dưới đây chỉ là gợi ý. Tiêu đề dài, ngắn, gọn, lạ, nghịch, đặt từ khóa chỗ nào cũng được nếu ý tưởng mạnh. Chỉ giữ cố định: video phải trả lời được điều tiêu đề hứa, không khẳng định sai, không buộc tội ai khi chưa có kết luận chính thức.
+
 > Thumbnail kéo **mắt**, tiêu đề kéo **não**. Hai thứ phải bổ sung cho nhau.
 
 ## 1. Công thức: Title = Nỗi đau + Tò mò + Cụ thể

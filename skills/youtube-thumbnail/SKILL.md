@@ -5,6 +5,8 @@ description: Bộ hướng dẫn định hướng thiết kế thumbnail YouTube
 
 # YouTube Thumbnail — quy trình có cổng kiểm
 
+> **TỰ DO SÁNG TẠO (mặc định từ 26/12/2026, mọi kênh):** toàn bộ quy tắc có mã, phiếu, điểm số, "đúng 3 phương án", và các Cổng 1–3 bên dưới là **gợi ý và công cụ soi lỗi, không bắt buộc, không chặn**. Người làm được chọn bố cục, màu, font, chữ, tiêu đề và phong cách tự do; ý tưởng mạnh hơn quy tắc. Chỉ giữ cố định: nói thật (T3), kích thước xuất và font đủ dấu tiếng Việt, quyền sử dụng ảnh, và yêu cầu trực tiếp của người dùng. Nếu câu nào bên dưới viết "bắt buộc", "phải", "làm lại", "❌ thì sửa", hiểu là "nên cân nhắc". Xem khung đầy đủ ở đầu `references/quy-tac.md`.
+
 ## 0. Trước khi làm bất cứ gì
 
 1. **Đọc toàn bộ `references/quy-tac.md`.** Đây là danh sách quy tắc có mã (D1…K3) dùng cho mọi bước. Bảng tóm tắt trong file này không thay thế được nó. Khi cần chọn màu, đọc thêm `references/mau-sac-van-ban.md`; chọn font, đọc `references/font-chu.md`; tiêu đề, đọc `references/tieu-de.md`; bố cục khó hoặc cần ví dụ, đọc `references/bo-cuc.md`; phong cách ảnh thật hay ảnh vẽ, đọc `references/phong-cach.md`; nếu phiên vẽ bằng AI hoặc ghép ảnh, đọc `references/ve-bang-ai.md`.

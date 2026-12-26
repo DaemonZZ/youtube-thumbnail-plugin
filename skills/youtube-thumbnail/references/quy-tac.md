@@ -1,5 +1,15 @@
 # Bộ quy tắc có mã (đọc toàn bộ mỗi lần dùng skill)
 
+> ## TỰ DO SÁNG TẠO (mặc định từ 26/12/2026, mọi kênh)
+> **Mọi quy tắc có mã ở dưới (D, S, B, C, F, M, T1, T2, T4, K) chỉ là GỢI Ý để tham khảo. Không quy tắc nào là bắt buộc, không có điểm sàn, không cổng nào được chặn.** Bố cục, màu, font, độ dài và giọng chữ, độ dài tiêu đề, số màu, vùng trống, cỡ chữ, phong cách, cặp ảnh-tiêu đề: người làm tự quyết theo ý tưởng mạnh nhất. Khi một gợi ý cản ý tưởng hay thì bỏ gợi ý, không bỏ ý tưởng; không cần xin phép, không cần biện hộ từng mã.
+> Các cổng và phép thử (Cổng 1–3, K1–K3) chỉ dùng để **soi và báo** điểm yếu, ghi vào bảng chấm cho người dùng cân nhắc; ❌ không phải lý do để vẽ lại hay từ chối.
+> **Chỉ còn bốn điều giữ cố định** (không phải vì thẩm mỹ):
+> 1. **Nói thật (T3):** video phải trả lời được điều tiêu đề và chữ trên ảnh hứa; không bịa số liệu, không khẳng định sai về sức khỏe, tài chính, pháp lý; không buộc tội ai khi chưa có kết luận chính thức.
+> 2. **Kích thước xuất** đúng khung nền tảng (ngang 1280×720, dọc 1080×1920) và **font có đủ dấu tiếng Việt** (không lỗi ô vuông).
+> 3. **Quyền sử dụng ảnh** (ảnh thật phải có nguồn, giấy phép).
+> 4. **Yêu cầu trực tiếp của người dùng** trong lần gọi đó đứng trên mọi thứ khác.
+> Nhận diện thương hiệu của kênh (màu, font, logo) cũng chỉ là gợi ý cho thumbnail và tiêu đề, trừ khi người dùng nói phải theo.
+
 Mỗi quy tắc có một **mã** (D1, S1, B1, M3, …). Phiếu thiết kế, các cổng kiểm và bảng chấm đều ghi mã này, để mỗi quyết định truy được về một quy tắc cụ thể. Chi tiết và ví dụ nằm ở các file `bo-cuc.md`, `mau-sac-van-ban.md`, `font-chu.md`, `tieu-de.md`.
 
 Cột **Giai đoạn** cho biết quy tắc được kiểm ở cổng nào: **P** = phiếu thiết kế (Cổng 1), **N** = ảnh nền chưa chữ (Cổng 2), **H** = ảnh hoàn chỉnh (Cổng 3).
