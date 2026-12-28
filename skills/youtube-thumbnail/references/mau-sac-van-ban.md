@@ -1,5 +1,7 @@
 # Văn bản & Màu sắc
 
+> Chỗ tra cứu khi bí, không phải danh sách phải đạt. Ý tưởng mạnh thì cứ làm khác.
+
 ## 1. Độ tương phản chữ và nền
 
 | Nền | Màu chữ |
@@ -12,21 +14,21 @@
 
 ## 2. Quy tắc chữ trên thumbnail
 
-1. **3–5 từ, tối đa 2 dòng.** Người xem chỉ lướt qua dưới 1 giây. Cách đếm: con số ("8", "2026", "$5M") tính là một từ; ký hiệu (→, ?, !, vs) không tính. Vượt 1–2 từ thì chấp nhận được nếu vẫn đọc hết trong một cái liếc ở bản thu nhỏ; vượt nhiều hơn thì cắt.
+1. **Đọc hết trong một cái liếc.** Đo bằng việc đọc có kịp không, không đếm từ. Một câu trọn ý 8–10 từ chia hai dòng to rõ hơn hẳn một mẩu 4 từ cụt nghĩa.
 2. **Đọc được ở cỡ nhỏ**: trên điện thoại thumbnail chỉ rộng ~160–250 px.
 3. **Font dày, không chân**, thường VIẾT HOA, tối đa 1–2 font, đủ dấu tiếng Việt. Chi tiết chọn font, cỡ chữ, cách xử lý viền: xem `font-chu.md`.
 4. **Tô màu riêng một từ khóa** (vàng, đỏ, xanh lá, hoặc khối nền màu).
 5. **Tách chữ khỏi nền** bằng viền dày, bóng đổ hoặc khối nền. Lỗi hay gặp nhất: chữ trắng không viền trên nền sáng.
 6. **Đúng lưới**: nằm gọn trong một hàng hoặc một cột 1/3, không đè mặt, tránh góc thời lượng.
 7. **Dễ hiểu ngay, không bắt suy nghĩ**: người xem đọc một lần là hiểu, chỉ cần liên quan tới video. **Ưu tiên đùa, hài, hoặc chạm vào tranh luận, bê bối, điều gây tranh cãi** có thật trong video (ví dụ "COCA-COLA ĐỔ HÓA ĐƠN CHO CON CÁ"). Cấm khẳng định điều video không nói.
-8. **Không chép nguyên tiêu đề lên ảnh** (xem `tieu-de.md`); chữ ngắn hơn và gọn hơn tiêu đề.
+8. **Không chép nguyên tiêu đề lên ảnh** (xem `tieu-de.md` của skill youtube-seo); chữ ngắn hơn và gọn hơn tiêu đề.
 
 ## 3. Quy tắc màu chung
 
 1. **Tối đa 3 màu chính**: một màu chủ lực, một màu chữ, một màu nhấn. Hơn 3 màu là loạn.
 2. **Màu nhấn dùng ít** (khoảng 10%).
 3. **Màu phải khớp cảm xúc chủ đề.**
-4. **Màu thương hiệu chính thức của kênh (định nghĩa ở SKILL.md mục 1; quy định màu riêng cho thumbnail không tính) đặt lên trên bộ màu chủ đề** và lặp lại qua mọi video để người xem nhận ra kênh. Ví dụ, cùng là tin tức: SBS (Hàn) dùng xanh dương và trắng, NTV (Nhật) dùng hồng và vàng, VTV dùng đỏ và vàng.
+4. **Màu thương hiệu chính thức của kênh đặt lên trên bộ màu chủ đề** và lặp lại qua mọi video để người xem nhận ra kênh. Ví dụ, cùng là tin tức: SBS (Hàn) dùng xanh dương và trắng, NTV (Nhật) dùng hồng và vàng, VTV dùng đỏ và vàng.
 5. **Làm nổi chủ thể**: làm tối hoặc mờ nền, viền sáng quanh người, hoặc chủ thể có màu còn phần còn lại đen trắng.
 6. **Phép thử đen trắng**: bỏ màu mà chữ và chủ thể vẫn tách khỏi nền thì tương phản đạt.
 7. **Văn hóa thiết kế khác nhau theo quốc gia**: Hàn, Nhật nhồi nhiều chữ trong khối màu; kênh Mỹ ít chữ, khung sạch. Nhưng tất cả vẫn theo lưới 1/3.

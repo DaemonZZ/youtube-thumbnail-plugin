@@ -1,15 +1,16 @@
 # Bàn giao cho công cụ vẽ (AI tạo ảnh, ghép ảnh)
 
-Skill không vẽ, nhưng khi phiên dùng AI tạo ảnh (Flow, ChatGPT, Midjourney…) hay ghép ảnh, bản định hướng phải được chuyển sang dạng công cụ đó làm đúng được. Phần này giúp các quy tắc không bị "rơi" ở bước vẽ.
+Khi phiên dùng AI tạo ảnh (Flow, ChatGPT, Midjourney…) hay ghép ảnh, phương án được chọn phải được chuyển sang dạng công cụ đó làm đúng được. Phần này giúp ý tưởng không bị "rơi" ở bước vẽ.
 
 Phong cách `anh-ve` dùng mục 1–3; phong cách `anh-that` dùng mục 4 (xem `phong-cach.md`).
 
 ## 1. Nguyên tắc
 
-- **Ảnh nền không có chữ.** AI tạo ảnh hay sai dấu tiếng Việt. Chữ ghép sau bằng công cụ khác (C1–C5, F1–F4).
-- **Đưa quy tắc vào prompt**, không chỉ mô tả hình: vị trí chủ thể theo phần ba, độ cao của mắt/điểm nhấn, vùng phải để trống, danh sách màu được phép, góc dưới phải trống.
+- **Ảnh nền không có chữ.** AI tạo ảnh hay sai dấu tiếng Việt. Chữ ghép sau bằng công cụ khác.
+- **Có bản nháp thô thì gửi kèm** (công cụ nhận ảnh mẫu): ghép sơ vai chính, vai phụ, chỗ trống cho chữ, rồi ghi rõ từng chỗ cần sửa.
+- **Đưa bố cục vào prompt**, không chỉ mô tả hình: vị trí chủ thể theo phần ba, độ cao của mắt/điểm nhấn, vùng phải để trống, danh sách màu được phép, góc dưới phải trống.
 - **Chừa lề**: AI hay đặt chủ thể quá thấp hoặc quá to. Xin ảnh rộng hơn một chút (nhiều không gian phía trên và hai bên) để còn cắt/dịch về đúng đường 1/3 khi ghép.
-- **Màu**: ghi mã hex và cụm "only these colors… no other colors". Liệt kê rõ màu cấm nếu chủ đề có phối sai (M5).
+- **Màu**: ghi mã hex và cụm "only these colors… no other colors". Liệt kê rõ màu cấm nếu chủ đề có phối sai.
 
 ## 2. Khung prompt (tiếng Anh, vì công cụ AI hiểu tốt hơn)
 
@@ -33,7 +34,7 @@ Bottom-right corner empty. Leave extra space above the glass.
 Tense, warning mood, single soft top light.
 ```
 
-## 3. Khi ảnh AI trả về chưa đúng (Cổng 2)
+## 3. Khi ảnh AI trả về chưa đúng
 
 | Lỗi trên ảnh | Sửa |
 |---|---|
@@ -43,7 +44,7 @@ Tense, warning mood, single soft top light.
 | Có chữ, logo giả, khung viền | Prompt sửa: "remove all text, logos and borders" |
 | Góc dưới phải có chi tiết quan trọng | Dịch hoặc cắt; nếu không được thì vẽ lại |
 
-Vẽ lại tối đa khoảng 3 lần. Sau đó, nếu vẫn chưa đạt, dừng lại và báo người dùng những mục còn ❌ cùng cách xử lý đề xuất, thay vì cứ thế đi tiếp.
+Vẽ lại tối đa khoảng 3 lần. Sau đó, nếu vẫn chưa đạt, dừng lại và báo người dùng những chỗ còn yếu cùng cách xử lý đề xuất, thay vì cứ thế đi tiếp.
 
 ## 4. Ghép ảnh thật (ảnh chụp người, sản phẩm)
 

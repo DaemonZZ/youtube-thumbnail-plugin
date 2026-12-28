@@ -1,5 +1,7 @@
 # Bố cục & Ánh nhìn
 
+> Chỗ tra cứu khi bí, không phải danh sách phải đạt. Ý tưởng mạnh thì cứ làm khác.
+
 ## Mục lục
 1. Khung và lưới 1/3
 2. Ánh nhìn chữ Z

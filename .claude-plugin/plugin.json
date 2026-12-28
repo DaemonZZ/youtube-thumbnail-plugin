@@ -1,7 +1,18 @@
 {
   "name": "youtube-thumbnail",
-  "version": "1.4.0",
-  "description": "Định hướng thumbnail YouTube cho mọi kênh: 3 phương án có dẫn chứng, chờ chọn rồi mới vẽ, qua 3 cổng kiểm; chấm thumbnail có sẵn và đặt tiêu đề.",
-  "author": { "name": "ThumbSkill" },
-  "keywords": ["youtube", "thumbnail", "tiêu đề", "bố cục", "màu sắc", "font"]
+  "version": "2.3.1",
+  "description": "Thumbnail và SEO YouTube cho mọi kênh: học từ ảnh CTR cao và đối thủ, 3 cặp ảnh + tiêu đề để chọn, metadata có nghiên cứu, sổ CTR và chẩn đoán CTR thấp.",
+  "author": {
+    "name": "ThumbSkill"
+  },
+  "keywords": [
+    "youtube",
+    "thumbnail",
+    "tiêu đề",
+    "bố cục",
+    "màu sắc",
+    "font",
+    "seo",
+    "ctr"
+  ]
 }

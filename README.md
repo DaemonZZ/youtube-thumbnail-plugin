@@ -1,25 +1,27 @@
 # youtube-thumbnail (plugin Claude Code)
 
-Định hướng thumbnail YouTube cho mọi kênh. Không vẽ: đưa 3 phương án có lý do dẫn từ tài liệu, chờ chọn, bàn giao cho công cụ vẽ của phiên, rồi kiểm ảnh qua 3 cổng.
+Thumbnail và SEO cho video YouTube, mọi kênh. Mục tiêu là có người bấm: học từ ảnh đã có CTR cao, đưa 3 cặp ảnh + tiêu đề để chọn, soi ảnh thật cạnh đối thủ, ghi lại CTR để lần sau làm tốt hơn.
 
-## Gồm
-- Skill `youtube-thumbnail` (tự kích hoạt khi nói "làm thumbnail", "chấm thumbnail", "đặt tiêu đề"…)
-- Lệnh `/youtube-thumbnail:thumbnail [video/chủ đề] [anh-that | anh-ve]`
-- Lệnh `/youtube-thumbnail:phong-cach [anh-that | anh-ve | xoa]`: đặt phong cách mặc định cho riêng session
-- Lệnh `/youtube-thumbnail:cham-thumbnail [ảnh] [tiêu đề]`
+## Lệnh
+| Lệnh | Việc |
+|---|---|
+| `/youtube-thumbnail:thumbnail [video] [anh-that \| anh-ve]` | 3 cặp ảnh + tiêu đề, chọn rồi vẽ |
+| `/youtube-thumbnail:cham-thumbnail [ảnh] [tiêu đề]` | Soi ảnh có sẵn |
+| `/youtube-thumbnail:seo [video]` | Từ khóa, tiêu đề, mô tả, chương, hashtag, tags |
+| `/youtube-thumbnail:ctr [kênh] [số liệu]` | Sổ CTR và chẩn đoán CTR thấp |
+| `/youtube-thumbnail:phong-cach [anh-that \| anh-ve \| xoa]` | Phong cách ảnh mặc định của session |
 
-## Phong cách ảnh
-- `anh-that`: ảnh chụp, ảnh vệ tinh có nguồn và giấy phép, ghép khung, thêm chữ.
-- `anh-ve`: AI tạo ảnh hoặc họa sĩ vẽ.
+Hai skill tự chạy khi nói bình thường: `youtube-thumbnail` ("làm thumbnail", "ảnh này ổn không") và `youtube-seo` ("đặt tiêu đề", "làm SEO", "CTR thấp").
 
-Không ghi thì lấy mặc định của session, rồi của kênh; chưa có thì hỏi một câu kèm đề xuất theo đối thủ. Thêm phong cách mới trong `references/phong-cach.md`.
+## Sổ CTR
+Nằm ở `~/.youtube-thumbnail/ctr/`, ngoài plugin, không đưa lên GitHub. Nhập nhanh bằng file xuất từ YouTube Studio: Analytics → Advanced mode → Export.
 
 ## Cài
 ```
-claude plugin marketplace add /đường/dẫn/youtube-thumbnail-plugin
+claude plugin marketplace add DaemonZZ/youtube-thumbnail-plugin
 claude plugin install youtube-thumbnail@thumbskill
 ```
-Từ GitHub: `claude plugin marketplace add DaemonZZ/youtube-thumbnail-plugin` rồi `claude plugin install youtube-thumbnail@thumbskill`.
+Cần `yt-dlp` và Python có Pillow để so với đối thủ.
 
 ## Cập nhật
-Sửa file trong `skills/youtube-thumbnail/`, tăng `version` trong `.claude-plugin/plugin.json`, rồi `claude plugin marketplace update thumbskill`.
+Sửa trong `skills/`, tăng `version` trong `.claude-plugin/plugin.json`, rồi `claude plugin marketplace update thumbskill` và `claude plugin update youtube-thumbnail@thumbskill`.

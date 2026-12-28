@@ -1,5 +1,7 @@
 # Font chữ cho thumbnail
 
+> Chỗ tra cứu khi bí, không phải danh sách phải đạt. Ý tưởng mạnh thì cứ làm khác.
+
 ## 1. Yêu cầu bắt buộc
 
 1. **Đủ dấu tiếng Việt**, kể cả chữ hoa có dấu chồng (Ầ, Ẫ, Ữ, Ở). Nhiều font display nổi tiếng (ví dụ Bebas Neue bản gốc, nhiều font "impact" miễn phí) **thiếu hoặc lỗi dấu tiếng Việt**: luôn kiểm tra trước, hoặc dùng bản Việt hóa.
